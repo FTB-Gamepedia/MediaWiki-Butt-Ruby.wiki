@@ -10,7 +10,9 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Fi
 This method has no arguments.
 
 #### Example
-    names = butt.get_filerepo_names
-    names.each do |name|
-      puts name
-    end
+``` ruby
+names = butt.get_filerepo_names
+names.each do |name|
+  puts name
+end
+```
