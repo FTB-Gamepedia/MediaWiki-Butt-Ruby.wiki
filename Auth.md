@@ -14,6 +14,8 @@ This method should not be used by normal users, only internally by the MediaWiki
 ### create_account
 Creates an account using the standard procedure.
 
+See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Account_creation)
+
 #### Arguments
 * `username`: The desired username.
 * `password`: The desired password.
@@ -25,6 +27,8 @@ Creates an account using the standard procedure.
 
 ### create_account_email
 Creates an account using the random password sent by email procedure.
+
+See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Account_creation)
 
 #### Arguments
 * `username`: The desired username.
@@ -38,6 +42,7 @@ Creates an account using the random password sent by email procedure.
 ### login
 Logs the user into the wiki. This is generally required for editing and getting restricted data. Will return the result of #check_login
 
+See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Login)
 #### Arguments
 * `username`: The username
 * `password`: The password
@@ -47,6 +52,8 @@ Logs the user into the wiki. This is generally required for editing and getting 
 
 ### logout
 Logs the current user out. 
+
+See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Logout)
 
 #### Arguments
 No arguments.
