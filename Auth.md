@@ -40,7 +40,7 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Ac
 
 #### Example
 ``` ruby
-butt.create_account_email(“MyUser”, “MyEmailAddress@Whatever.com”, “es”, “Quiero una nueva acuenta porque quiero a comer caca”)
+butt.create_account_email("MyUser", "MyEmailAddress@Whatever.com", "es", "Quiero una nueva acuenta porque quiero a comer caca")
 ```
 
 ### login
