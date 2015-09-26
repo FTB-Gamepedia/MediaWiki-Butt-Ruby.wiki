@@ -34,3 +34,17 @@ backlinks.each do |buttlink|
   puts buttlink
 end
 ```
+
+### get_random_pages
+Returns an array of random pages.
+
+See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Lists)
+
+#### Arguments
+* `number_of_pages`: The number of articles to get. Defaults to 1, cannot be greater than 10 for users, and 20 for bots.
+* `namespace`: The namespace ID number. Defaults to 0, or the main namespace.
+
+#### Example
+``` ruby
+random_pages = get_random_pages(5, 1)
+```
