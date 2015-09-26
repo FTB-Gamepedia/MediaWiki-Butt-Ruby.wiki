@@ -11,10 +11,12 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Ca
 * `limit`: The maximum number of members to get. Defaults to 500, and cannot be greater than that unless the user is a bot. If the user is a bot, the limit cannot be greater than 5000.
 
 #### Examples
-    members = butt.get_category_members("Category:Butts", 5000)
-    members.each do |butt|
-      puts butt
-    end
+``` ruby
+members = butt.get_category_members("Category:Butts", 5000)
+members.each do |butt|
+  puts butt
+end
+```
 
 ### what_links_here
 Gets an array of backlinks to a given title.
@@ -26,7 +28,9 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Ba
 * `limit`: The maximum number of pages to get. Defaults to 500, and cannot be greater than that unless the user is a bot. If the user is a bot, the limit cannot be greater than 5000.
 
 #### Example
-    backlinks = butt.what_links_here("Butt", 5000)
-    backlinks.each do |buttlink|
-      puts buttlink
-    end
+``` ruby
+backlinks = butt.what_links_here("Butt", 5000)
+backlinks.each do |buttlink|
+  puts buttlink
+end
+```
