@@ -5,10 +5,24 @@ The sub-module of MediaWiki::Butt for query property actions. Its methods are in
 Gets the wiki text for the given page. Returns nil if it for some reason cannot get the text, for example, if the page does not exist. Returns a string.
 
 See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Revisions)
+
 #### Arguments
 * `title`: The page
 
 #### Example
 ``` ruby
 text = butt.get_text("User:Pendejo")
+```
+
+### get_id
+Gets the ID number for the given page. Returns nil if it cannot get the ID.
+
+See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Revisions)
+
+#### Arguments
+* `title`: The page title
+
+#### Example
+``` ruby
+id = butt.get_id("User:Pendejo")
 ```
