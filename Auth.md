@@ -23,7 +23,9 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Ac
 * `reason`: The reason for creating the account, as shown in the account creation log. Optional.
 
 #### Example
-    butt.create_account("Username", "Password", "es", "EmailAddress@MailMain.com", "Quiero un nuevo acuenta sin embargo correocontraseña")
+``` ruby
+butt.create_account("Username", "Password", "es", "EmailAddress@MailMain.com", "Quiero un nuevo acuenta sin embargo correocontraseña")
+```
 
 ### create_account_email
 Creates an account using the random password sent by email procedure.
@@ -37,7 +39,9 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Ac
 * `language`: The language code to be set as default for the account. Defaults to 'en', or English. Use the language code, not the name.
 
 #### Example
-    butt.create_account_email(“MyUser”, “MyEmailAddress@Whatever.com”, “es”, “Quiero una nueva acuenta porque quiero a comer caca”)
+``` ruby
+butt.create_account_email(“MyUser”, “MyEmailAddress@Whatever.com”, “es”, “Quiero una nueva acuenta porque quiero a comer caca”)
+```
 
 ### login
 Logs the user into the wiki. This is generally required for editing and getting restricted data. Will return the result of #check_login
@@ -48,7 +52,9 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Lo
 * `password`: The password
 
 #### Example
-    butt.login("Username", "Password")
+``` ruby
+butt.login("Username", "Password")
+```
 
 ### logout
 Logs the current user out. 
@@ -59,4 +65,6 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Lo
 No arguments.
 
 #### Example
-    butt.logout
+``` ruby
+butt.logout
+```
