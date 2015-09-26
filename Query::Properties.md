@@ -9,4 +9,6 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Re
 * `title`: The page
 
 #### Example
-    text = butt.get_text("User:Pendejo")
+``` ruby
+text = butt.get_text("User:Pendejo")
+```
