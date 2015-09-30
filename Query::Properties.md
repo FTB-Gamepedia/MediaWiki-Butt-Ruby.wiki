@@ -28,7 +28,7 @@ id = butt.get_id("User:Pendejo")
 ```
 
 ### get_edit_token
-Gets the edit token for the given page. This method should rarely be used by normal users.
+Gets the edit token for the given page. This method should rarely be used by normal users. If no user is logged in at the time, it will return "+\\".
 
 See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Tokens)
 
