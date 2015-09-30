@@ -26,3 +26,14 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Re
 ``` ruby
 id = butt.get_id("User:Pendejo")
 ```
+
+### get_edit_token
+Gets the edit token for the given page. This method should rarely be used by normal users.
+
+See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Tokens)
+
+#### Arguments
+* `page_name`: The page name
+
+#### Example
+No example provided as this method should basically never be used by normal users. See [[Edit]] for an example of this being used.
