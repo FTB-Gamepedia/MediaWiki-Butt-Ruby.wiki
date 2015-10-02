@@ -13,13 +13,15 @@ butt = MediaWiki::Butt.new("http://ftb.gamepedia.com")
 ```
 
 ## Methods
-### is_current_user_bot
-Returns true if the currently logged in user is in the "bot" group. This can be helpful to some developers, but it is mostly for use internally in MediaWiki::Butt.
+### is_user_bot
+Returns true if the given user is in the "bot" group. This can be helpful to some developers, but it is mostly for use internally in MediaWiki::Butt. Returns true if the user is a bot, false if they are not, and false if it cannot get a user.
 
+#### Arguments
+* `username`: The username to check. If omitted, will use the currently logged in user.
 #### Example
 ``` ruby
 butt.login("Username", "Password")
-if is_current_user_bot == true
+if is_user_bot == true
   # do shit
 end
 ```
