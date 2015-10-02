@@ -16,19 +16,3 @@ names.each do |name|
   puts name
 end
 ```
-
-### get_usergroups
-Gets the usergroups for the currently logged in user. If no user is logged in, it returns false.
-
-See also: [MediaWiki action documentation](https://mediawiki.org/wiki/API:Userinfo)
-
-#### Arguments
-This method takes no arguments.
-
-#### Example
-``` ruby
-groups = butt.get_usergroups
-if groups.include? "some group"
-  return true
-end
-```
