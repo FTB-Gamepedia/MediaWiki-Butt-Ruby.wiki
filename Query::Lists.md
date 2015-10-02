@@ -48,3 +48,44 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Li
 ``` ruby
 random_pages = get_random_pages(5, 1)
 ```
+
+### get_usergroups
+Gets an array of all the user's groups. Returns an array of all the user's groups, or false if the username argument is nil and Butt is not logged in as anyone.
+
+See also: [Userinfo](https://mediawiki.org/wiki/API:Userinfo), [Users](https://www.mediawiki.org/wiki/API:Users)
+
+#### Arguments
+* `username`: The username to get groups of. Optional. Defaults to the currently logged in user.
+
+#### Example
+``` ruby
+groups = butt.get_usergroups
+if groups.include? "some group"
+  return true
+end
+```
+
+### get_contrib_count
+Gets contribution count for the user. Returns false if username argument is nil and Butt is not logged in. An integer value of the contribution count if autoparse is false. A formatted string version of the contribution count if autoparse is true.
+
+
+See also: [Userinfo](https://mediawiki.org/wiki/API:Userinfo), [Users](https://www.mediawiki.org/wiki/API:Users)
+
+#### Arguments
+* `username`: The username to get the contribution count of. Optional. Defaults to the currently logged in user.
+* `autoparse`: Whether to automatically format the string with commas. Defaults to true.
+
+#### Example
+``` ruby
+count = butt.get_contrib_count("Fuccboi")
+puts "Vés a este fuccboi, él tiene #{count} contribuciones! Puto!"
+```
+
+### get_userlists
+Gets user information. This method should rarely be used by normal users. Returns the full parsed response if successful, or nil if the username argument is nil and the Butt is not logged in.
+
+See also: [Userinfo](https://mediawiki.org/wiki/API:Userinfo), [Users](https://www.mediawiki.org/wiki/API:Users)
+
+#### Arguments
+* `prop`: The usprop parameter.
+* `username`: The username to get info for. Optional. Defaults to the currently logged in user if ommitted.
