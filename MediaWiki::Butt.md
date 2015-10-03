@@ -22,7 +22,7 @@ Returns true if the given user is in the "bot" group. This can be helpful to som
 #### Example
 ``` ruby
 butt.login("Username", "Password")
-if is_user_bot? == true
+if is_user_bot?
   # do shit
 end
 ```
