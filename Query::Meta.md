@@ -16,3 +16,14 @@ names.each do |name|
   puts name
 end
 ```
+
+### get_current_user_meta
+Gets meta information for the currently logged in user. Returns the full response, or false if not logged in. This is mostly used for compatibility with not setting the username argument in some query methods.
+
+See also: [MediaWiki action documentation](https://mediawiki.org/wiki/API:Userinfo)
+
+#### Arguments
+* `prop`: The uiprop to get.
+
+#### Example
+This method shouldn't really be used for general use. 
