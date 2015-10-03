@@ -81,6 +81,83 @@ count = butt.get_contrib_count("Fuccboi")
 puts "Vés a este fuccboi, él tiene #{count} contribuciones! Puto!"
 ```
 
+### get_userrights
+Gets an array of the user rights for the user. Returns false if `username` is nil and the Butt is not logged in.
+
+See also: [Userinfo](https://mediawiki.org/wiki/API:Userinfo), [Users](https://www.mediawiki.org/wiki/API:Users)
+
+#### Arguments
+* `title`: The user to get the rights for. Optional. Defaults to the currently logged in user.
+
+#### Example
+``` ruby
+rights = butt.get_userrights("TheOneWithAllTheRights")
+puts "Look at all his rights!"
+rights.each do |r|
+  puts r
+end
+```
+
+### get_registration_time
+Gets a DateTime object of when the user registered. Returns false if `username` is nil and the Butt is not logged in.
+
+See also: [Userinfo](https://mediawiki.org/wiki/API:Userinfo), [Users](https://www.mediawiki.org/wiki/API:Users)
+
+#### Arguments
+* `username`: The username to get the registration date and time of. Optional. Defaults to the currently logged in user.
+
+#### Example
+``` ruby
+datetime = butt.get_registration_time
+# do something with this object
+```
+
+### get_user_gender
+Gets the gender for the provided user. Returns a string of "male", "female", or "unknown".
+
+See also: See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Users)
+
+#### Arguments
+* `username`: The user.
+
+#### Example
+``` ruby
+if butt.get_user_gender == "male"
+  "Él es un hombre"
+end
+```
+
+### get_search_result_amount
+Gets the amount of results for the search value. Returns an int.
+
+See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Search)
+
+#### Arguments
+* `search_value`: The thing to search for.
+* `namespace`: The namespace to search in. Defaults to the main namespace. If it is not a valid namespace, it will still use the main namespace.
+
+#### Example
+``` ruby
+number_of_results = butt.get_search_result_amount("SatanicSanta")
+results = butt.get_search_result_amount("SatanicSanta")
+if number_of_results > 0
+  results.each do |r|
+    puts r
+  end
+end
+```
+
+### get_search_results
+Gets an array containing page titles that matched the search.
+
+See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Search)
+
+#### Arguments
+See get_search_result_amount
+
+#### Example
+See get_search_result_amount
+
 ### get_userlists
 Gets user information. This method should rarely be used by normal users. Returns the full parsed response if successful, or nil if the username argument is nil and the Butt is not logged in.
 
