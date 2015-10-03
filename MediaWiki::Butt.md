@@ -33,7 +33,7 @@ Performs a generic HTTP POST action and provides the response. This method gener
 #### Arguments
 * `params`: A basic hash containing MediaWiki API parameters. Please see [the MediaWiki API](https://mediawiki.org/wiki/API) for more information.
 * `autoparse`: Whether to provide a parsed version of the response's JSON, or the raw response. Will default to true.
-* `setcookie`: Whether you want to set the auth cookie. You probably don't. This is only used in [[Auth]]. Will default to false.
+* `header`: The header hash. Optional.
 
 #### Examples
 ``` ruby
@@ -43,5 +43,5 @@ params = {
   lgpassword: 'password',
   format: 'json'
 }
-response = butt.post(params, true, true)
+response = butt.post(params, true, { 'set-cookie' => 'cookie' })
 ```
