@@ -30,7 +30,7 @@ id = butt.get_id("User:Pendejo")
 ### get_token
 Gets the token for the given type. This method should rarely be used by normal users. If no user is logged in at the time, it will return "+\\".
 
-See also: [API:Tokens](https://www.mediawiki.org/wiki/API:Tokens), [API:Info (what the gem actually uses)[https://www.mediawiki.org/wiki/API:Info]
+See also: [API:Tokens](https://www.mediawiki.org/wiki/API:Tokens), [API:Info (what the gem actually uses](https://www.mediawiki.org/wiki/API:Info)
 
 #### Arguments
 * `type`: The type of token.
