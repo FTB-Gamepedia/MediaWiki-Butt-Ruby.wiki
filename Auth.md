@@ -1,6 +1,15 @@
 The sub-module of MediaWiki::Butt for authentication actions. Its methods are included in [[MediaWiki::Butt]], so you can use these methods with your instance of MediaWiki::Butt.
 
 ## Methods
+### check_create
+Checks the create error and fails with the appropriate error. Does not return anything.
+
+#### Arguments
+* `error`: The parsed error code string.
+
+#### Example
+This method should not be used by normal users, only internally by the MediaWiki::Butt developers.
+
 ### check_login
 Checks the login result for errors. Returns true if it is successful, else false with an error raised.
 
