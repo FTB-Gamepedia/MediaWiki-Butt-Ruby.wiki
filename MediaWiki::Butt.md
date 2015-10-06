@@ -31,7 +31,7 @@ end
 Performs a generic HTTP POST action and provides the response. This method generally should not be used by the user, unless there is not a method provided by the Butt developers for a particular action.
 
 #### Arguments
-* `params`: A basic hash containing MediaWiki API parameters. Please see [the MediaWiki API](https://mediawiki.org/wiki/API) for more information.
+* `params`: A basic hash containing MediaWiki API parameters. Please see [the MediaWiki API](https://mediawiki.org/wiki/API) for more information. Note that the 'format' parameter is not necessary, because it will always be 'json'.
 * `autoparse`: Whether to provide a parsed version of the response's JSON, or the raw response. Will default to true.
 * `header`: The header hash. Optional.
 
@@ -40,8 +40,7 @@ Performs a generic HTTP POST action and provides the response. This method gener
 params = {
   action: 'login',
   lgname: 'username',
-  lgpassword: 'password',
-  format: 'json'
+  lgpassword: 'password'
 }
 response = butt.post(params, true, { 'set-cookie' => 'cookie' })
 ```
