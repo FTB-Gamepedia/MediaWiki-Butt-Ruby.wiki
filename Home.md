@@ -1,4 +1,4 @@
-Welcome to the MediaWiki::Butt Ruby Gem wiki!
+Welcome to the MediaWiki::Butt Ruby Gem wiki! This is arguably the most informative source of documentation for the MediaWiki::Butt Gem, however, it is completely in-progress and incomplete.
 
 Below is a basic list of method names. Documentation can be seen on their appropriate wiki page.
 ## List of methods
