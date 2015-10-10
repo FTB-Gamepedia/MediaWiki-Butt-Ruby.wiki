@@ -17,13 +17,50 @@ Below is a basic list of method names. Documentation can be seen on their approp
 
 ### Query
 #### Meta
-* `get_file_reponames`
+##### SiteInfo
+* `get_siteinfo`
+* `get_statistics`
+* `get_general`
+* `get_extensions`
+* `get_languages`
+* `get_namespaces`
+* `get_namespace_aliases`
+* `get_special_page_aliases`
+* `get_magic_words`
+* `get_all_usergroups`
+* `get_allowed_file_extensions`
+* `get_restrictions_data`
+* `get_restriction_types`
+* `get_restriction_levels`
+* `get_skins`
+* `get_extension_tags`
+* `get_function_hooks`
+* `get_variables`
+
+##### FileRepoInfo
+* `get_filerepoinfo`
+* `get_filerepo_names`
+* `get_filerepo_rooturls`
+* `get_local_filerepos`
+* `get_nonlocal_filerepos`
+* `get_filerepo_urls`
+* `get_filerepo_thumburls`
+* `get_filerepo_favicons`
+
+##### UserInfo
 * `get_current_user_meta`
+* `get_current_user_name`
+* `current_user_hasmsg?`
+* `get_changeable_groups`
+* `get_realname`
+* `get_email_address`
+* `get_current_user_options`
 
 #### Properties
 * `get_text`
 * `get_id`
 * `get_token`
+* `get_categories_in_page`
 
 #### Lists
 * `what_links_here`
