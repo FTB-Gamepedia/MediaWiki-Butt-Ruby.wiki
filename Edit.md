@@ -11,9 +11,9 @@ See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Ed
 #### Arguments
 * `title`: The page title
 * `text`: The new content
-* `summary`: The edit summary (optional)
 * `minor`: Whether to mark it as minor, boolean, defaults to false.
 * `bot`: Whether to mark it as bot, boolean, defaults to true.
+* `summary`: The edit summary (optional)
 
 #### Example
 ``` ruby
