@@ -2,7 +2,7 @@ The sub-module of MediaWiki::Butt for query list actions. Its methods are includ
 
 ## Methods
 ### get_category_members
-Returns an array of all pagee titles that belong to a given category.
+Returns an array of all page titles that belong to a given category.
 
 See also: [MediaWiki action documentation](https://www.mediawiki.org/wiki/API:Categorymembers)
 
