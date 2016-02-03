@@ -122,9 +122,7 @@ See also: See also: [MediaWiki action documentation](https://www.mediawiki.org/w
 
 #### Example
 ``` ruby
-if butt.get_user_gender == "male"
-  "Él es un hombre"
-end
+if butt.get_user_gender == "male" then "Él es un hombre"
 ```
 
 ### get_search_result_amount
